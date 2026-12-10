@@ -185,9 +185,9 @@ If the index isn't working correctly:
 
 ## Container Image
 
-The `martoc/mcp-azure-documentation` container image is published to Docker Hub with the documentation index pre-built.
+The `ghcr.io/martoc/mcp-azure-documentation` container image is published to the GitHub Container Registry with the documentation index pre-built.
 
-- **Image**: `martoc/mcp-azure-documentation`
+- **Image**: `ghcr.io/martoc/mcp-azure-documentation`
 - **Platforms**: `linux/amd64`, `linux/arm64`
 - **CI/CD**: Built and published automatically via GitHub Actions on push to `main`
 - **Index**: Pre-built at image build time from `MicrosoftDocs/azure-docs` `main` branch
